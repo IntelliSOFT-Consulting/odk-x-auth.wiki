@@ -1,1 +1,0 @@
-## Project architecture content and diagrams here
