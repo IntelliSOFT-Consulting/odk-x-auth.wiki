@@ -4,4 +4,4 @@
    * [Project Architecture](https://github.com/IntelliSOFT-Consulting/odk-x-auth/wiki/Project-Architecture)
    * [Screens](https://github.com/IntelliSOFT-Consulting/odk-x-auth/wiki/Screens)
    * [Setup](https://github.com/IntelliSOFT-Consulting/odk-x-auth/wiki/Setup)
-   * Demo Server
+   * [Demo Server](https://github.com/IntelliSOFT-Consulting/odk-x-auth/wiki/Demo-Server)
