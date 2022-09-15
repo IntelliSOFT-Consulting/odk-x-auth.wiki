@@ -1,4 +1,4 @@
-# System Architecture
+# Project Architecture
 The diagram below shows the components of the ODK-X Sync Endpoint.
 
 ![endpoint](https://user-images.githubusercontent.com/113521068/190176885-dfa33143-057e-4f07-840a-bbf22ad0ecb9.png)
