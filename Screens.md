@@ -2,16 +2,15 @@
 ***
 Login Screen
 
-![sc1](https://user-images.githubusercontent.com/16693480/190112694-0130a14f-d74e-44cb-9343-71c4ad63ca55.png)
+![login](https://user-images.githubusercontent.com/113521068/191707039-e32067ec-f410-462d-8e0f-9b92a496de3b.png)
 
 * Here, the admin logs in with their username and password then proceeds to the application.
-
 
 ***
 
 Dashboard Screen
 
-![sc2](https://user-images.githubusercontent.com/16693480/190112705-545f453d-3d30-4134-a451-7105261b74d1.png)
+![dashboard](https://user-images.githubusercontent.com/113521068/191707128-e1b42769-d28b-472b-aed5-2eda67eb4c7c.png)
 
 * Here, the admin is able to view the number of users and groups created in the system and access the users and groups pages on clicking the tiles.
 
@@ -19,7 +18,7 @@ Dashboard Screen
 
 Users List
 
-![sc3](https://user-images.githubusercontent.com/16693480/190112706-da97cb86-9d0d-4a48-9c22-48e1a6561470.png)
+![users list](https://user-images.githubusercontent.com/113521068/191707186-ef93a8a8-d2a7-41c9-abc3-bc306366636c.png)
 
 * Here, the admin is able to view the users currently registered in the system, add a user, edit and delete an existing user.
 
@@ -27,14 +26,14 @@ Users List
 
 Create New User Screen
 
-![sc4](https://user-images.githubusercontent.com/16693480/190112709-b39bb6ab-f34f-48c9-9537-9dd6424b6aa1.png)
+![new user](https://user-images.githubusercontent.com/113521068/191707224-bb6b34a6-0837-4682-a0d2-58e305146cf1.png)
 
 * Here, the admin can create a new user by filling in the required credentials.
 
 ***
 Groups List Screen
 
-![sc5](https://user-images.githubusercontent.com/16693480/190112712-f4754d4c-a565-4909-8c8a-fb9a693b6251.png)
+![groups list](https://user-images.githubusercontent.com/113521068/191707262-5baae8e0-2eaa-4b83-8439-64716db7aae8.png)
 
 * Here, the admin is able to view the list of all groups created, edit and delete the groups as required.
 
@@ -48,11 +47,9 @@ Create New Group Screen
 ***
 Assign User to Group Screen
 
-![sc7](https://user-images.githubusercontent.com/16693480/190112724-6da854d9-8899-44d7-9cc4-3e05a2fee71a.png)
-
+![assign user](https://user-images.githubusercontent.com/113521068/191707464-3f819c89-a49c-4011-a22e-562565610274.png)
 
 * Here, the admin can assign a user to one or more groups and assign them a role. 
-
 
 ***
 
@@ -60,16 +57,13 @@ My Account Information Screen
 
 ![sc8](https://user-images.githubusercontent.com/16693480/190112729-9c819f0b-a533-4479-8524-6dbf01945045.png)
 
-
 * Here, the user can view their information - username, userID and the groups they belong to. They can also edit this information.
-
 
 ***
 
 Password Reset Screen - Email
 
 ![sc9](https://user-images.githubusercontent.com/16693480/190112733-331ba26c-0aff-4b52-aa16-8a084f94e280.png)
-
 
 * Here, when the admin forgets their password, they input their email so as to request the password reset link.
 
