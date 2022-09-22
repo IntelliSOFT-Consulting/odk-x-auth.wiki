@@ -1,12 +1,10 @@
 # Project Brief
 
-The main objective of this project is to provide users of ODK-X-based solutions with a more user-friendly experience and minimise security risks. Through the current interface user onboarding, registration, and role creation and management are complex and tedious due to the nature of phpLDAPadmin, the web-based Lightweight Directory Access Protocol (LDAP) administration tool used.
+* **Project:** Open Data Kit -X (ODK-X) Enhancement 
+* **Client name:** Digital Square at PATH 
+* **Project period:** August 2022 to September 2022
 
-Secondly, it is impossible to support some workflows that are needed in production environments. When utilizing ODK-X, it is currently not possible to;
-1. Securely generate and hand over credentials to end-users (via email, SMS, or any communication channel).
-> * Technical system administrators have to create these accounts, note down the credentials and send them to the application users. This approach works well only for environments with a small IT staff, or in cases where a small number of ad-hoc accounts are needed.
-2. Handle any password resetting or do minimal account-related functionality without an IT support’s intervention.
+In response to the call in the  Global Goods Innovators community to improve, advance or enhance the broader global good community and tools, IntelliSOFT has re-engineered (design and software development) the Open Data Kit -X (ODK-X), an open-source tool designed for data collection and management in resource-constrained settings. The re-engineering done by IntelliSOFT included enhancing the user experience through the navigation process, improving user management, and minimizing security risks.
 
-Our solution is to design and develop a web user interface (UI) through which user accounts, groups, and their respective roles will be managed (created, read, modified and deleted) to make the process of onboarding new users and providing support faster. The custom web user interface will communicate with OpenLDAP through a custom API.
+The improved and simplified user management experience and secure credential generation make it easier for technical and non-technical team members to use the ODK-X. This is in line with the overall goal of the ODK-X tools to eliminate the need for any software engineering skills when designing and using data management applications in a bid to propel social impact. 
 
-Additionally, this application will be used to activate user accounts and initiate password reset requests. Users will receive email notifications once any action related to their account is taken. During password reset requests, users will be redirected to this UI to change their passwords.
