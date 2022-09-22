@@ -33,7 +33,7 @@ Create New User Screen
 ***
 Groups List Screen
 
-![groups list](https://user-images.githubusercontent.com/113521068/191707262-5baae8e0-2eaa-4b83-8439-64716db7aae8.png)
+![groups list](https://user-images.githubusercontent.com/113521068/191713034-f846abcf-1069-430f-a012-be13117a56fb.png)
 
 * Here, the admin is able to view the list of all groups created, edit and delete the groups as required.
 
@@ -49,7 +49,7 @@ Assign User to Group Screen
 
 ![assign user](https://user-images.githubusercontent.com/113521068/191707464-3f819c89-a49c-4011-a22e-562565610274.png)
 
-* Here, the admin can assign a user to one or more groups and assign them a role. 
+* Here, the admin can assign a user to a group and assign them a role.
 
 ***
 
@@ -57,7 +57,7 @@ My Account Information Screen
 
 ![sc8](https://user-images.githubusercontent.com/16693480/190112729-9c819f0b-a533-4479-8524-6dbf01945045.png)
 
-* Here, the user can view their information - username, userID and the groups they belong to. They can also edit this information.
+* Here, the user can view their information - username, userID and the groups they belong to. They can edit their username here.
 
 ***
 
